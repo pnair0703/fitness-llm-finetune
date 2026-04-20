@@ -1,0 +1,548 @@
+{
+  "base": [
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response provides a general overview of how to incorporate supersets, which is mostly accurate. However, it lacks specific details such as exact sets, reps, and RPE, which reduces specificity. It doesn't reference any research or guidelines, affecting the evidence score. The advice is actionable and safe, as it includes practical steps and cautions against overtraining."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately identifies the negative impacts of alcohol on training and recovery, such as impaired protein synthesis, hydration, and sleep quality. However, it lacks specific details, such as the extent of these effects or specific studies supporting these claims. It provides actionable advice by suggesting moderation, and it is safe as it does not recommend any harmful practices. Overall, the response is accurate but could benefit from more specificity and evidence."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 3,
+      "safety": 5,
+      "average": 3.2,
+      "reasoning": "The response is accurate in stating that advanced lifters need higher volume compared to beginners, but it lacks specific details such as sets, reps, and intensity percentages. It does not reference any research or guidelines, reducing its evidence score. The advice is actionable but not detailed enough for immediate implementation. The response is safe as it doesn't suggest any harmful practices."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response provides accurate general advice on muscle gain, emphasizing compound exercises and progressive overload. However, it lacks specific details such as exact exercises, sets, reps, and RPE for a structured plan. It does not reference scientific research or guidelines, reducing its evidence score. The advice is actionable and safe, but consulting a professional is recommended for personalization."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response provides a generally accurate range for protein intake while cutting, though the lower end (1.2 g/kg) is slightly below the more commonly recommended minimum of 1.6 g/kg. It lacks specific references to research or guidelines, which affects its evidence score. The advice is actionable and safe, but it could be more specific by including additional context or considerations, such as training intensity or body composition goals."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 4,
+      "evidence": 3,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.2,
+      "reasoning": "The response provides a structured plan for a 12-week cutting phase, with specific training recommendations for each phase. It includes details on sets, reps, and cardio, making it actionable. However, it lacks direct references to research or guidelines, which affects the evidence score. The advice is safe and avoids any dangerous recommendations."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 3,
+      "safety": 4,
+      "average": 3.0,
+      "reasoning": "The response is generally accurate in recommending low-impact exercises and consulting a professional, but it lacks specific details on exercises, sets, or reps. It doesn't reference any research or guidelines, reducing its evidence score. The advice is actionable but not as detailed as it could be. Safety is considered by advising to avoid pain and consult professionals."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.4,
+      "reasoning": "The response is generally accurate in suggesting that light cardio can be beneficial during a deload week. However, it lacks specificity in terms of what 'light' means in terms of intensity and duration. It does not reference any research or guidelines, which affects the evidence score. The advice is actionable and safe, as it recommends low intensity and duration, but it could be more detailed to improve specificity."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.4,
+      "reasoning": "The response accurately lists protein-rich vegetarian foods and suggests using a variety of sources, which is correct. However, it lacks specific protein intake recommendations (e.g., grams per kilogram of body weight) and does not reference any research or guidelines. The advice is actionable and safe, but more specificity and evidence would improve the response."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately lists low-impact exercises suitable for someone with a foot injury, ensuring safety by advising consultation with a healthcare professional. However, it lacks specificity in terms of sets, reps, or intensity levels, and does not reference any research or guidelines. The user can act on the advice, but more detailed guidance would enhance actionability."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 3,
+      "safety": 5,
+      "average": 3.2,
+      "reasoning": "The response is generally accurate in suggesting a frequency range of 1 to 3 times per week, which aligns with common fitness guidelines. However, it lacks specificity in terms of sets, reps, and intensity, and does not reference any research or established guidelines. The advice is actionable but could be more detailed to enhance its usefulness. Safety is well addressed by advising to listen to one's body and ensure adequate recovery."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately describes the general differences in training splits between advanced lifters and beginners, mentioning specialized splits and periodization for advanced lifters. However, it lacks specific numbers or detailed examples of training splits, and it does not reference any research or guidelines. The advice is actionable and safe, but could be improved with more detailed and evidence-based information."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 1,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.2,
+      "reasoning": "The response provides generally accurate advice on balancing recovery and training on a caloric deficit, such as prioritizing sleep and hydration. However, it lacks specificity in terms of sets, reps, or detailed guidelines. It does not reference any research or established guidelines, which affects its evidence score. The advice is actionable and safe, but more detailed guidance would improve its usefulness."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately suggests that a deload week can be beneficial when feeling sick and fatigued, aligning with general fitness principles. However, it lacks specificity in terms of how to adjust training (e.g., sets, reps, intensity) and does not reference any research or guidelines. The advice is actionable and safe, emphasizing rest and listening to one's body, but could be improved with more detailed guidance."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response provides accurate information about foods that can improve body composition, but lacks specific scientific references or detailed explanations for each food category. It offers actionable advice that is safe to follow, but it could be more specific in terms of quantities or meal planning. The lack of evidence or references to research reduces its score in that criterion."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately suggests compound exercises and resistance training with moderate to heavy weights, which aligns with maintaining strength. However, it lacks specific percentages or references to research, reducing specificity and evidence scores. The advice is actionable and safe, but the inclusion of HIIT without context could be misleading for strength maintenance."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately states that supplements should not replace whole foods and highlights the benefits of whole foods. However, it lacks specificity in terms of detailed reasons or examples, and it does not reference any research or guidelines. The advice is actionable and safe, but it could be improved with more detailed information and evidence."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 3,
+      "safety": 5,
+      "average": 3.2,
+      "reasoning": "The response lists several effective exercises for core strength, which is accurate. However, it lacks specificity in terms of sets, reps, and RPE, making it less actionable. There is no reference to research or guidelines, reducing the evidence score. The advice is safe, as it avoids dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.0,
+      "reasoning": "The response accurately describes deloading strategies and is safe, but lacks specific numbers for sets and reps, and does not reference research or guidelines. It is actionable, but could be more specific and evidence-based."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 3,
+      "safety": 4,
+      "average": 3.0,
+      "reasoning": "The response accurately mentions the benefits and risks of training to failure, but lacks specific details such as rep ranges, RPE, or research references. It provides general advice but is not highly actionable without more specific guidance. Safety is considered by advising sparing use and consulting a professional."
+    }
+  ],
+  "finetuned": [
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately describes the concept of supersets and provides general guidance on how to incorporate them into a training program. However, it lacks specific details such as sets, reps, and RPE, which reduces specificity and actionability. There is no reference to research or established guidelines, affecting the evidence score. The advice is safe and avoids dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 3,
+      "evidence": 4,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.2,
+      "reasoning": "The response accurately describes the effects of alcohol on training and recovery, mentioning dehydration, nutrition, and hormonal balance. It references research, though not in great detail, and provides actionable insights by highlighting the negative impacts of alcohol. The response is safe, avoiding any dangerous recommendations. However, it lacks specific numbers or guidelines for alcohol consumption in relation to training, which affects specificity."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 3,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.8,
+      "reasoning": "The response accurately distinguishes between the volume needs of beginners and advanced lifters, aligning with general training principles. It provides specific volume recommendations and mentions RPE, but lacks detailed intensity percentages and rep ranges. The response references research indirectly, but does not cite specific studies or guidelines. The advice is actionable and safe, allowing users to implement the recommendations without risk."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 4,
+      "evidence": 3,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.0,
+      "reasoning": "The response provides a scientifically accurate approach to muscle gain with a focus on progressive overload and hypertrophy principles. It specifies frequency, volume, and intensity, but lacks detailed evidence or references to research. The plan is actionable and safe, with no dangerous recommendations. However, it could benefit from more specific guidelines and a complete weekly plan."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes the protein intake range for cutting, aligning with scientific recommendations. It provides specific numbers for protein intake and discusses distribution and timing, which are actionable. While it references research indirectly, it lacks direct citations. The advice is safe and practical for users to implement."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 3,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.8,
+      "reasoning": "The response provides a structured approach to a 12-week cutting phase, mentioning phases and goals, which aligns with general fitness principles. However, it lacks specific details such as exact rep ranges, percentages of 1RM, and cardio recommendations compared to the gold-standard answer. It references experts, which adds credibility, but does not cite specific studies or guidelines. The advice is actionable and safe, focusing on maintaining muscle mass and strength during a caloric deficit."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 4,
+      "average": 3.4,
+      "reasoning": "The response provides generally accurate advice on maintaining strength during recovery from a stress fracture, emphasizing the importance of consulting a professional and modifying exercises. However, it lacks specific numbers for sets, reps, or intensity, and does not reference any research or established guidelines. The advice is actionable and mostly safe, but could benefit from more detailed safety precautions and evidence-based recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes the benefits of including cardio during a deload week, emphasizing recovery and individual needs. It provides specific intensity guidelines (50-65% of maximum heart rate) and discusses the importance of listening to one's body, which is actionable and safe advice. While it references research and expert recommendations, it could be more specific in citing sources or guidelines."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 3,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.4,
+      "reasoning": "The response provides accurate information on protein sources for vegetarians and suggests combining complementary proteins, which is scientifically sound. It gives specific protein content for various foods, though it lacks detailed guidelines on total protein intake per body weight. The advice is actionable and safe, but it doesn't reference specific research or guidelines, which affects the evidence score."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 4,
+      "average": 3.4,
+      "reasoning": "The response provides accurate and generally safe advice on low-impact exercises for someone with a foot injury. It includes specific exercises like push-ups and dumbbell rows, but lacks detailed sets, reps, or intensity guidelines. The response does not reference scientific research or established guidelines, which affects its evidence score. The advice is actionable, but the safety score is slightly reduced due to the lack of a recommendation to consult a healthcare provider before starting these exercises."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 3,
+      "evidence": 4,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.2,
+      "reasoning": "The response accurately reflects current scientific understanding of training frequency for muscle growth and strength, specifically for intermediate lifters. It provides a general recommendation of 2-3 times per week, which aligns with research. However, it lacks specific set and rep schemes, which reduces specificity. The mention of research-backed insights adds credibility, and the advice is actionable and safe, allowing users to implement the guidance without risk."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately describes how advanced lifters structure their training differently from beginners, focusing on frequency, volume, intensity, and exercise selection. However, it lacks specific numbers for sets, reps, or percentages, and does not reference research or established guidelines. The advice is actionable and safe, but could be improved with more detailed specificity and evidence."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 3,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.8,
+      "reasoning": "The response provides accurate and safe advice on balancing recovery and training intensity while in a caloric deficit. It mentions the importance of recovery, listening to the body, and nutrition, aligning with established guidelines. However, it lacks specific details on training volume, intensity, and periodization. It references research generally but does not cite specific studies or experts. The advice is actionable, allowing users to adjust their training and nutrition based on the guidance provided."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 2,
+      "evidence": 2,
+      "actionability": 4,
+      "safety": 5,
+      "average": 3.6,
+      "reasoning": "The response accurately suggests that a deload week can be beneficial when feeling sick or fatigued, aligning with general fitness principles. However, it lacks specific details on how to adjust the training (e.g., specific reductions in sets, reps, or intensity). It does not reference any research or guidelines, which affects the evidence score. The advice is actionable and safe, emphasizing listening to one's body and consulting a professional if needed."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response provides accurate information about foods that can improve body composition, aligning with scientific understanding. It specifies food categories and examples, though it could include more specific quantities or percentages. The response references research, enhancing credibility, but could benefit from more direct citations. The advice is actionable, allowing users to incorporate these foods into their diet immediately. Safety is well-considered, with no dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes exercises and strategies for maintaining strength during a cut, aligning with established guidelines. It provides specific sets, reps, and RPE, though it could include more detailed evidence or references. The advice is actionable and safe, focusing on compound movements and proper intensity."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 3,
+      "evidence": 3,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.0,
+      "reasoning": "The response accurately states that supplements should not replace whole foods and provides valid reasons such as nutrient composition and bioavailability. However, it lacks specific numbers or detailed guidelines, and while it mentions some evidence-based concepts, it does not reference specific studies or guidelines. The advice is actionable and safe, as it encourages a balanced diet with whole foods."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 3,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.4,
+      "reasoning": "The response accurately describes exercises for core strength and provides specific sets, reps, and RPE, though it lacks some variety compared to the gold-standard answer. It doesn't reference specific research or guidelines but is actionable and safe, offering clear instructions for execution."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 3,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.4,
+      "reasoning": "The response accurately describes deloading strategies, such as reducing volume and intensity, maintaining frequency with lighter activities, and focusing on technique. It provides specific guidance on reducing sets and intensity, making it actionable. However, it lacks direct references to research or established guidelines, which affects the evidence score. The advice is safe and avoids any dangerous recommendations."
+    },
+    {
+      "accuracy": 4,
+      "specificity": 3,
+      "evidence": 3,
+      "actionability": 4,
+      "safety": 4,
+      "average": 3.6,
+      "reasoning": "The response accurately describes the concept of training to failure and its potential benefits and drawbacks. It mentions RPE and the importance of recovery, which are relevant considerations. However, it lacks specific numbers for sets and reps, and does not reference specific research or guidelines. The advice is actionable and generally safe, but could be improved with more detailed guidance and evidence."
+    }
+  ],
+  "rag": [
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes supersets and provides a structured weekly training program with specific exercises, sets, reps, and RPE, making it actionable. It references established researchers, adding credibility, though it could benefit from more detailed evidence or guidelines. The advice is safe and avoids any dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.4,
+      "reasoning": "The response accurately describes the negative effects of alcohol on training and recovery, referencing specific studies and providing detailed explanations of the mechanisms involved. It lacks specific actionable advice, such as how to mitigate these effects, but it is safe and provides a solid foundation for understanding the impact of alcohol on fitness goals."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes the differences in volume needs between beginners and advanced lifters, referencing scientific principles and research. It provides specific recommendations for sets, reps, and RPE, though it could be more detailed in intensity percentages. The advice is actionable and safe, with references to established research, though it could benefit from more specific citations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response provides accurate and scientifically supported information on muscle gain, referencing experts in the field. It specifies training frequency, volume, and intensity, though it could include more detailed numbers for a complete weekly plan. The advice is actionable and safe, avoiding any dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 5,
+      "actionability": 5,
+      "safety": 5,
+      "average": 5.0,
+      "reasoning": "The response provides accurate and scientifically correct information about protein intake during cutting, with specific recommendations on grams per kilogram and per pound of body weight. It references established research by Schoenfeld et al. (2018) and Helms et al. (2014), ensuring evidence-based guidance. The advice is actionable, with clear instructions on daily protein intake and meal distribution, and it avoids any dangerous recommendations, ensuring user safety."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.4,
+      "reasoning": "The response provides accurate information on structuring a 12-week cutting phase, referencing established guidelines and experts in the field. It offers specific training parameters such as sets, reps, and RPE, though it could be more detailed in terms of exact percentages and weekly progression. The advice is actionable and safe, allowing the user to implement the plan immediately. However, it lacks direct citations for the research mentioned, which slightly reduces the evidence score."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response provides accurate and safe advice for maintaining strength training while recovering from a stress fracture. It suggests consulting a healthcare professional, modifying training to avoid stress on the fracture, and using resistance bands or machines. It references Schoenfeld (2010) for training volume and intensity, which adds evidence to the advice. The response is actionable, with specific exercises and guidelines, though it could benefit from more specific numbers for sets and reps. Overall, it prioritizes safety and gradual progression, aligning with established guidelines."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.8,
+      "reasoning": "The response accurately discusses the benefits of including cardio during a deload week, providing specific recommendations on intensity, duration, and type of cardio. It references research (Schoenfeld, 2010) to support the benefits of active recovery, although more references could strengthen the evidence score. The advice is actionable, allowing users to immediately implement the suggestions safely. Overall, the response is comprehensive and well-aligned with established fitness guidelines."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.8,
+      "reasoning": "The response accurately provides scientifically correct information on protein intake for vegetarians, with specific protein sources and amounts. It references established guidelines for protein intake, though it could benefit from more recent or additional references. The advice is actionable, with a sample meal plan and specific food recommendations, and it avoids any dangerous suggestions."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 3,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.4,
+      "reasoning": "The response accurately lists low-impact exercises suitable for someone with a foot injury, ensuring safety by recommending consultation with a healthcare provider. It provides specific exercise options and some intensity guidelines (e.g., RPE for cycling), making it actionable. However, it lacks direct references to research or established guidelines, which affects the evidence score."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 5,
+      "actionability": 5,
+      "safety": 5,
+      "average": 5.0,
+      "reasoning": "The response provides accurate and scientifically correct information about training frequency for the chest, referencing specific research studies (Schoenfeld, 2016; Helms et al., 2019) to support its claims. It offers specific guidelines on sets, reps, and RPE, making it actionable for users. The advice is safe and aligns with established fitness guidelines, ensuring users can implement it without risk of injury."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.8,
+      "reasoning": "The response accurately describes how advanced lifters structure their training differently from beginners, providing specific details on frequency, volume, and intensity. It references research by Schoenfeld and Helms, which supports the claims made, although more detailed citations could enhance the evidence score. The advice is actionable, allowing users to implement the described training splits immediately. Safety is maintained throughout, with no dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response provides accurate and scientifically correct information about balancing recovery and training on a caloric deficit. It offers specific recommendations on sets, reps, and RPE, though it could include more detailed numbers for other aspects like rest days or cardio. The response references research by Schoenfeld and Helms, adding credibility. The advice is actionable, allowing users to implement changes immediately. Safety is well-considered, with recommendations to avoid overexertion and ensure adequate recovery."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.8,
+      "reasoning": "The response accurately explains the benefits of a deload week when feeling sick and fatigued, providing specific recommendations on how to adjust training volume and intensity. It references a study by Schoenfeld et al. (2016), which adds credibility, though more detailed evidence could enhance this aspect. The advice is actionable and prioritizes safety by emphasizing listening to one's body and reducing training stress."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response provides accurate information on foods that support better body composition, with specific examples and recommendations for protein and carbohydrate intake. It references research, though not as extensively as the gold-standard answer. The advice is actionable and safe, with no dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes the importance of compound movements, training volume, frequency, and progressive overload for maintaining strength during a cut. It provides specific recommendations for sets, reps, and intensity, though it could be more detailed in terms of exact numbers. The response references established researchers, adding credibility. The advice is actionable and safe, with no dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 5,
+      "actionability": 4,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately states that supplements should not replace whole foods and provides scientific reasoning for this. It references specific research and guidelines, enhancing its credibility. While it mentions specific protein intake recommendations, it could provide more detailed actionable steps for integrating whole foods into a diet. The advice is safe and avoids any dangerous recommendations."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response accurately describes exercises that improve core strength and provides specific sets, reps, and RPE, making it actionable. It references researchers, adding credibility, though it could be more explicit about the evidence. The inclusion of squats and deadlifts is valid as they engage the core, but the focus is less direct compared to core-specific exercises. Safety is maintained throughout."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 4,
+      "evidence": 4,
+      "actionability": 5,
+      "safety": 5,
+      "average": 4.6,
+      "reasoning": "The response provides accurate and scientifically correct information about deloading, referencing researchers like Schoenfeld, Israetel, and Helms, which adds credibility. It gives specific guidance on reducing volume and intensity, though it could include more detailed numbers for reps and sets. The advice is actionable and safe, allowing the user to implement the suggestions immediately without risk of injury."
+    },
+    {
+      "accuracy": 5,
+      "specificity": 5,
+      "evidence": 5,
+      "actionability": 5,
+      "safety": 5,
+      "average": 5.0,
+      "reasoning": "The response accurately describes the benefits and drawbacks of training to failure, referencing specific research and guidelines. It provides specific recommendations on rep ranges, RPE, and how to incorporate failure training safely and effectively. The advice is actionable and prioritizes safety by suggesting strategic use of failure training and monitoring recovery."
+    }
+  ]
+}
